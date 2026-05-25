@@ -35,6 +35,7 @@ Shodan=
 VirusTotal=
 Hunterio=
 HaveIBeenPwned=
+Circl=
 ```
 
 Leave a value empty when you do not want to configure that service through the file.
@@ -286,6 +287,34 @@ Demo mode example:
 HaveIBeenPwned=demo-api-key
 ```
 
+## Circl
+
+Circl can be used without an API key. When **`Circl`** is empty, the `vuln_lookup` module operates using standard public access.
+
+Official website: [https://vulnerability.circl.lu](https://vulnerability.circl.lu)
+
+Configuration without a key:
+
+```ini
+[Keys]
+Circl=
+```
+
+Configuration with a key:
+
+```ini
+[Keys]
+Circl=your-circl-key
+```
+
+Environment variable:
+
+```text
+RECONSR_CIRCL
+```
+
+
+
 ## Complete Default Example
 
 The following example shows the default API key configuration.
@@ -298,4 +327,5 @@ Shodan=
 VirusTotal=
 Hunterio=
 HaveIBeenPwned=
+Circl=
 ```
