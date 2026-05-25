@@ -1,4 +1,4 @@
-# Global Configuration
+# Global Settings
 
 This page explains the main settings in **`configs/config.txt`**, including scan depth, default concurrency limits, per-function concurrency, and per-function delay values.
 

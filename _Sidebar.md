@@ -5,7 +5,7 @@
 ### ⚙️ Configuration
 * [Global Settings](Global-Configuration)
 * [Scope Boundaries](Scope-Management)
-* [Network & DNS Options](Network-Configuration)
+* [Network Configuration](Network-Configuration)
 
 ### 🔌 Integrations
 * [API Credentials](API-Keys)

@@ -1,4 +1,4 @@
-# Usage
+# CLI Operations
 
 This guide covers the basic usage and supported input formats for the ReconSR framework.
 

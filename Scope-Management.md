@@ -1,4 +1,4 @@
-# Scope Management
+# Scope Boundaries
 
 This page explains how ReconSR uses **`configs/scope.txt`** to exclude domains, IP addresses, and ASNs from processing.
 

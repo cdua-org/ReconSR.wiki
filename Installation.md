@@ -1,4 +1,4 @@
-# Installation
+# Installation & Deployment
 
 ReconSR installation is simple: download the archive for your platform, unpack it into the directory where you want to run the tool, and start the binary.
 
@@ -85,4 +85,3 @@ After the first startup:
 Before starting ReconSR, create the **`configs/`** directory and add the configuration files you want to manage manually.
 
 Use this option when you already know which global settings, scope rules, network settings, API keys, or offline databases you want to configure.
-
