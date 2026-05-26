@@ -10,3 +10,14 @@
 ### 🔌 Integrations
 * [API Credentials](API-Keys)
 * [Offline Datasets](Offline-Datasets)
+
+### 🧠 Intelligence Modules
+* [AbuseIPDB](AbuseIPDB)
+* [Anubis DB](Anubis)
+* [ASN Metadata](ASNMetaData)
+* [DNS](DNS)
+* [Domains by Certs](DomainsByCerts)
+* [HackerTarget](HackerTarget)
+* [Have I Been Pwned](HaveIBeenPwned)
+* [Hunter.io](Hunterio.md)
+* [IP Metadata](IPMetaData)

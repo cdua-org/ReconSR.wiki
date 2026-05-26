@@ -92,7 +92,7 @@ This applies to:
 
 If a required key is missing, the related functions are not returned to the dispatcher and are not scheduled for execution.
 
-**`HackerTarget`** and **`Shodan`** have special behavior and are described separately below.
+**`Circl`**, **`HackerTarget`** and **`Shodan`** have special behavior and are described separately below.
 
 ## Demo Mode
 
@@ -110,6 +110,7 @@ Shodan=demo-api-key
 VirusTotal=demo-api-key
 Hunterio=demo-api-key
 HaveIBeenPwned=demo-api-key
+Circl=
 ```
 
 **`HackerTarget`** is shown as empty because it does not use demo mode.
