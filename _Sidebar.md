@@ -19,5 +19,5 @@
 * [Domains by Certs](DomainsByCerts)
 * [HackerTarget](HackerTarget)
 * [Have I Been Pwned](HaveIBeenPwned)
-* [Hunter.io](Hunterio.md)
+* [Hunter.io](Hunterio)
 * [IP Metadata](IPMetaData)

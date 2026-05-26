@@ -1,4 +1,4 @@
-# Anubis
+# Anubis DB
 
 > [!NOTE]
 > This module does **not** require any API keys or credentials. However, its behavior is governed by the global network and resolver settings. For comprehensive instructions on adjusting network-level settings, refer to the [Network Configuration](Network-Configuration) page.
