@@ -22,6 +22,7 @@
 * [Hunter.io](Hunterio)
 * [IP2Location](IP2Location)
 * [IP Metadata](IPMetaData)
+* [IPinfo.io](IPinfo)
 * [IPv4 Ambiguous](IPv4Ambiguous)
 * [Mail Crypto](MailCrypto)
 * [MaxMind](MaxMind)

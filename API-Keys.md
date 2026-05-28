@@ -36,6 +36,7 @@ VirusTotal=
 Hunterio=
 HaveIBeenPwned=
 Circl=
+IPinfo=
 ```
 
 Leave a value empty when you do not want to configure that service through the file.
@@ -89,6 +90,7 @@ This applies to:
 - **`VirusTotal`**
 - **`Hunterio`**
 - **`HaveIBeenPwned`**
+- **`IPinfo`**
 
 If a required key is missing, the related functions are not returned to the dispatcher and are not scheduled for execution.
 
@@ -111,6 +113,7 @@ VirusTotal=demo-api-key
 Hunterio=demo-api-key
 HaveIBeenPwned=demo-api-key
 Circl=
+IPinfo=demo-api-key
 ```
 
 **`HackerTarget`** is shown as empty because it does not use demo mode.
@@ -288,6 +291,32 @@ Demo mode example:
 HaveIBeenPwned=demo-api-key
 ```
 
+## IPinfo
+
+IPinfo requires an API key. If **`IPinfo`** is empty, IPinfo-backed functions are not returned to the dispatcher and are not scheduled for execution. The module supports both the free Lite API tier and paid API tiers.
+
+Official website: [https://ipinfo.io/](https://ipinfo.io/)
+
+Configuration example:
+
+```ini
+[Keys]
+IPinfo=your-ipinfo-key
+```
+
+Environment variable:
+
+```text
+RECONSR_IPINFO
+```
+
+Demo mode example:
+
+```ini
+[Keys]
+IPinfo=demo-api-key
+```
+
 ## Circl
 
 Circl can be used without an API key. When **`Circl`** is empty, the `vuln_lookup` module operates using standard public access.
@@ -329,4 +358,5 @@ VirusTotal=
 Hunterio=
 HaveIBeenPwned=
 Circl=
+IPinfo=
 ```

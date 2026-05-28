@@ -392,6 +392,24 @@ ShodanDomainType=A
 ShodanDomainType=MX
 ```
 
+## IPinfo Options
+
+IPinfo settings control which API endpoint is used based on your subscription tier.
+
+> [!NOTE]
+> IPinfo requires an API key. See [API Credentials](API-Keys) for credential configuration.
+
+| Option | Default | Description |
+| --- | ---: | --- |
+| **`IPINFOPaid`** | `false` | Set to `true` if your configured API key belongs to a paid tier (Core, Plus, Max). This enables the rich lookup endpoint. Note: Enterprise tier is not supported. |
+
+Example:
+
+```ini
+[Options]
+IPINFOPaid=false
+```
+
 ## AbuseIPDB Options
 
 AbuseIPDB settings control the reporting window used for IP reputation checks.
@@ -596,6 +614,9 @@ HunterioMaxRetries=3
 ### Have I Been Pwned Options ###
 HaveIBeenPwnedDelayMs=65
 HaveIBeenPwnedMaxRetries=3
+
+### IPinfo Options ###
+IPINFOPaid=false
 
 [DoH]
 https://dns.cloudflare.com/dns-query
