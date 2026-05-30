@@ -24,6 +24,7 @@
 * [IP Metadata](IPMetaData)
 * [IPinfo.io](IPinfo)
 * [IPv4 Ambiguous](IPv4Ambiguous)
+* [LeakIX](LeakIX)
 * [Mail Crypto](MailCrypto)
 * [MaxMind](MaxMind)
 * [Shodan](Shodan)

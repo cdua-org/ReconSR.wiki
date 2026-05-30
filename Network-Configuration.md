@@ -143,7 +143,7 @@ These settings apply to modules that perform HTTP requests and other network ope
 
 | Option | Default | Description |
 | --- | ---: | --- |
-| **`HTTPTimeout`** | `30` | Timeout, in seconds, for HTTP requests and other module-level network requests, including RIPE, Shodan, VirusTotal, and similar services. |
+| **`HTTPTimeout`** | `30` | Timeout, in seconds, for HTTP requests and other module-level network requests, including RIPE, Shodan, VirusTotal, LeakIX, and similar services. |
 | **`MaxRetriesHT`** | `3` | Maximum retry attempts for HackerTarget API requests. |
 
 Example:
@@ -455,6 +455,26 @@ MaxRetriesCircl=3
 CirclRetryBaseDelay=5
 ```
 
+## LeakIX Options
+
+LeakIX settings control retry behavior for the LeakIX API module.
+
+> [!NOTE]
+> LeakIX requires an API key. See [API Credentials](API-Keys) for credential configuration.
+
+| Option | Default | Description |
+| --- | ---: | --- |
+| **`MaxRetriesLeakIX`** | `3` | Maximum retry attempts for LeakIX API requests. |
+
+The module enforces its own internal rate limit of approximately 1 request per second. On HTTP 429 responses, the module respects the `x-limited-for` header returned by the API to determine the backoff duration.
+
+Example:
+
+```ini
+[Options]
+MaxRetriesLeakIX=3
+```
+
 ## Hunter.io Options
 
 Hunter.io settings control email discovery filters, organization processing, pagination, and retries.
@@ -617,6 +637,9 @@ HaveIBeenPwnedMaxRetries=3
 
 ### IPinfo Options ###
 IPINFOPaid=false
+
+### LeakIX Options ###
+MaxRetriesLeakIX=3
 
 [DoH]
 https://dns.cloudflare.com/dns-query

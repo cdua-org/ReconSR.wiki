@@ -91,6 +91,7 @@ This applies to:
 - **`Hunterio`**
 - **`HaveIBeenPwned`**
 - **`IPinfo`**
+- **`LeakIX`**
 
 If a required key is missing, the related functions are not returned to the dispatcher and are not scheduled for execution.
 
@@ -114,6 +115,7 @@ Hunterio=demo-api-key
 HaveIBeenPwned=demo-api-key
 Circl=
 IPinfo=demo-api-key
+LeakIX=demo-api-key
 ```
 
 **`HackerTarget`** is shown as empty because it does not use demo mode.
@@ -317,6 +319,32 @@ Demo mode example:
 IPinfo=demo-api-key
 ```
 
+## LeakIX
+
+LeakIX requires an API key. If **`LeakIX`** is empty, LeakIX-backed functions are not returned to the dispatcher and are not scheduled for execution.
+
+Official website: [https://leakix.net/](https://leakix.net/)
+
+Configuration example:
+
+```ini
+[Keys]
+LeakIX=your-leakix-key
+```
+
+Environment variable:
+
+```text
+RECONSR_LEAKIX
+```
+
+Demo mode example:
+
+```ini
+[Keys]
+LeakIX=demo-api-key
+```
+
 ## Circl
 
 Circl can be used without an API key. When **`Circl`** is empty, the `vuln_lookup` module operates using standard public access.
@@ -344,7 +372,6 @@ RECONSR_CIRCL
 ```
 
 
-
 ## Complete Default Example
 
 The following example shows the default API key configuration.
@@ -359,4 +386,5 @@ Hunterio=
 HaveIBeenPwned=
 Circl=
 IPinfo=
+LeakIX=
 ```
