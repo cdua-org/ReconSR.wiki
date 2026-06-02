@@ -6,7 +6,7 @@ The Vulnerability Lookup module queries the CIRCL Vulnerability API to enrich `C
 
 This module can operate in two modes based on your configuration:
 1. **Unauthenticated**: If no API key is provided, the module operates normally but is subject to stricter rate limits.
-2. **Authenticated**: Providing a CIRCL API key in your [API Credentials](API-Keys) grants access to significantly higher rate limits.
+2. **Authenticated**: Providing a [CIRCL](https://vulnerability.circl.lu/) API key in your [API Credentials](API-Keys) grants access to significantly higher rate limits.
 
 In either case, you can tune the request delays and retry logic within your [Network Configuration](Network-Configuration) to optimize performance and handle rate-limit responses.
 
