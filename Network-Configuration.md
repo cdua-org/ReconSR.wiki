@@ -542,6 +542,51 @@ HaveIBeenPwnedMaxRetries=3
 > [!WARNING]
 > The default Have I Been Pwned delay is intended for the lowest paid tier. Change **`HaveIBeenPwnedDelayMs`** only for higher-tier subscriptions, and select the delay according to the request limits of your plan.
 
+## Netlas Options
+
+Netlas settings control request retries, subdomain scanning, and bulk download limits.
+
+> [!NOTE]
+> Netlas requires an API key. See [API Credentials](API-Keys) for credential configuration.
+
+| Option | Default | Description |
+| --- | ---: | --- |
+| **`MaxRetriesNetlas`** | `3` | Maximum retry attempts for Netlas API requests. |
+| **`NetlasRetryBaseDelay`** | `2` | Fallback base pause between Netlas API retry attempts (used if Retry-After header is missing), in seconds. |
+| **`NetlasScanSubdomains`** | `false` | Enable routing of subdomains to the Netlas domain endpoint in addition to root domains when set to `true`. |
+| **`NetlasLimitPerOneDownload`** | empty | Maximum number of results to download per request using the domains/download endpoint. If empty or `0`, the download functions are disabled. If set, ReconSR downloads the minimum of this configured limit, the available count, and your plan's Limit per one download. |
+| **`NetlasDownloadTimeout`** | `300` | Timeout specifically for Netlas data downloads (e.g., NDJSON streaming from the domains/download endpoint), in seconds. Set this high enough to allow large datasets to download without interruption, but be aware of the [global function timeout](Global-Configuration). |
+
+> [!WARNING]
+> For `NetlasLimitPerOneDownload`: Each download API call decreases the Request Limit by 1, and consumes 1 Search Coin for each document retrieved from the Netlas database. Setting a very high limit will result in a prolonged wait for the API to stream the NDJSON response. If the [global function timeout](Global-Configuration) is exceeded before the download completes, the process will be canceled and data may be lost.
+
+### Netlas Download Limit Logic
+
+ReconSR intelligently calculates the exact number of records to download to prevent exceeding your plan limits and to respect your configuration constraints. The logic works as follows:
+
+1. ReconSR checks your API key profile to determine your pricing plan's **Limit per one download**.
+2. If the download function is active (`NetlasLimitPerOneDownload > 0`), ReconSR makes 1 free request to the Netlas API to get the **total count** of available domains (e.g., domains sharing the same IP or related to a root domain).
+3. It then compares three values: your configured `NetlasLimitPerOneDownload`, the total available count, and your plan's limit. ReconSR will always request the **minimum** of these three values.
+
+**Examples:**
+
+* **Example 1 (Free Tier limit reached):**
+  A Free Tier user has a plan limit of `200`. The user sets `NetlasLimitPerOneDownload=1000`. The total count of available domains is `10000`. ReconSR will request **`200`** objects (the minimum of 1000, 10000, and 200).
+
+* **Example 2 (User configuration constraint):**
+  A Corporate Tier user has a plan limit of `10000000`. The user sets `NetlasLimitPerOneDownload=1000`. The total count of available domains is `40000`. ReconSR will request **`1000`** objects (the minimum of 1000, 40000, and 10000000).
+
+### Configuration Example
+
+```ini
+[Options]
+MaxRetriesNetlas=3
+NetlasRetryBaseDelay=2
+NetlasScanSubdomains=false
+NetlasLimitPerOneDownload=
+NetlasDownloadTimeout=300
+```
+
 ## Default Settings Guidance
 
 Keep the default settings unless you understand the operational and cost impact of each change. If you are unsure which value to change, leave the default value in place.
@@ -640,6 +685,13 @@ IPINFOPaid=false
 
 ### LeakIX Options ###
 MaxRetriesLeakIX=3
+
+### Netlas Options ###
+NetlasScanSubdomains=false
+NetlasLimitPerOneDownload=0
+MaxRetriesNetlas=3
+NetlasRetryBaseDelay=2
+NetlasDownloadTimeout=300
 
 [DoH]
 https://dns.cloudflare.com/dns-query

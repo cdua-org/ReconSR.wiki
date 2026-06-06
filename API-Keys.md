@@ -37,6 +37,7 @@ Hunterio=
 HaveIBeenPwned=
 Circl=
 IPinfo=
+Netlas=
 ```
 
 Leave a value empty when you do not want to configure that service through the file.
@@ -116,6 +117,7 @@ HaveIBeenPwned=demo-api-key
 Circl=
 IPinfo=demo-api-key
 LeakIX=demo-api-key
+Netlas=demo-api-key
 ```
 
 **`HackerTarget`** is shown as empty because it does not use demo mode.
@@ -345,6 +347,32 @@ Demo mode example:
 LeakIX=demo-api-key
 ```
 
+## Netlas
+
+Netlas requires an API key. If **`Netlas`** is empty, Netlas-backed functions are not returned to the dispatcher and are not scheduled for execution.
+
+Official website: [https://netlas.io/](https://netlas.io/)
+
+Configuration example:
+
+```ini
+[Keys]
+Netlas=your-netlas-key
+```
+
+Environment variable:
+
+```text
+RECONSR_NETLAS
+```
+
+Demo mode example:
+
+```ini
+[Keys]
+Netlas=demo-api-key
+```
+
 ## Circl
 
 Circl can be used without an API key. When **`Circl`** is empty, the `vuln_lookup` module operates using standard public access.
@@ -387,4 +415,5 @@ HaveIBeenPwned=
 Circl=
 IPinfo=
 LeakIX=
+Netlas=
 ```
