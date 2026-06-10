@@ -3,6 +3,8 @@
 The VirusTotal module interfaces with the [VirusTotal](https://www.virustotal.com) API v3 to query IP addresses and domains.
 
 > [!IMPORTANT]
+> **Data Attribution**: All threat intelligence, reputation scores, behavioral tags, associated metadata, etc., extracted by this module are exclusively provided by **[VirusTotal](https://www.virustotal.com)**.
+>
 > **API Key Required**: This module relies entirely on the VirusTotal API. If no API key is configured (see [API Credentials](API-Keys) for instructions), the module will expose zero capabilities and will not execute, adhering to our [Global Settings](Global-Configuration) logic.
 
 ## Configuration & Limits
