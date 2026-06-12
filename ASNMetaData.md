@@ -1,11 +1,14 @@
 # ASN Metadata
 
+The ASN Metadata module provides intelligence gathering for Autonomous System Numbers (ASNs) by querying the RIPEstat API. It is designed to extract organizational details, routing information, abuse contacts, and upstream transit peers.
+
+> [!IMPORTANT]
+> **Data Attribution**: All organizational details, routing prefixes, abuse contacts, and upstream peers, etc., extracted by this module are exclusively provided by **[RIPEstat](https://stat.ripe.net)**.
+
 > [!NOTE]
 > This module relies on the RIPEstat API and does **not** require any API credentials. Its behavior, including retry logic, recursion depth, and timeout boundaries, is governed by the global network and resolver settings. For comprehensive instructions on adjusting network-level settings, refer to the [Network Configuration](Network-Configuration) page.
 
 **Data Source**: [https://stat.ripe.net/](https://stat.ripe.net/)
-
-The ASN Metadata module provides intelligence gathering for Autonomous System Numbers (ASNs) by querying the RIPEstat API. It is designed to extract organizational details, routing information, abuse contacts, and upstream transit peers.
 
 ## Capabilities
 

@@ -1,12 +1,15 @@
 # Have I Been Pwned
 
+The Have I Been Pwned (HIBP) module integrates with Troy Hunt's extensive data breach database. It allows you to query whether a specific email address has been compromised in any known data breaches, pastebins, or stealer logs.
+
+> [!IMPORTANT]
+> **Data Attribution**: All compromise status, breach details, compromised infrastructure data, and leaked data classes, etc., extracted by this module are exclusively provided by **[Have I Been Pwned](https://haveibeenpwned.com)**.
+
 > [!WARNING]
 > **API Key Required**: This module strictly requires an active API key to function. If the `HaveIBeenPwned` key is missing from your configuration, the module simply will not return its functions for selection. For more details on how modules handle missing keys, refer to [Global Settings](Global-Configuration) and [API Credentials](API-Keys).
 
 > [!NOTE]
 > The HIBP API enforces strict rate limits. The module automatically handles these rate limits, including `HTTP 429` backoff directives, using the delay and retry settings defined in your [Global Settings](Global-Configuration) and [Network Configuration](Network-Configuration).
-
-The Have I Been Pwned (HIBP) module integrates with Troy Hunt's extensive data breach database. It allows you to query whether a specific email address has been compromised in any known data breaches, pastebins, or stealer logs.
 
 **Data Source**: [Have I Been Pwned](https://haveibeenpwned.com/)
 

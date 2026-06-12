@@ -114,7 +114,7 @@ Shodan=demo-api-key
 VirusTotal=demo-api-key
 Hunterio=demo-api-key
 HaveIBeenPwned=demo-api-key
-Circl=
+Circl=demo-api-key
 IPinfo=demo-api-key
 LeakIX=demo-api-key
 Netlas=demo-api-key
@@ -375,7 +375,7 @@ Netlas=demo-api-key
 
 ## Circl
 
-Circl can be used without an API key. When **`Circl`** is empty, the `vuln_lookup` module operates using standard public access.
+Circl can be used without an API key. When **`Circl`** is empty, the `vuln_lookup` module operates using standard public access. Alternatively, setting the key to **`demo-api-key`** activates demo mode, returning safe, simulated vulnerability and CPE data without generating any network traffic.
 
 Official website: [https://vulnerability.circl.lu](https://vulnerability.circl.lu)
 
@@ -397,6 +397,13 @@ Environment variable:
 
 ```text
 RECONSR_CIRCL
+```
+
+Demo mode example:
+
+```ini
+[Keys]
+Circl=demo-api-key
 ```
 
 

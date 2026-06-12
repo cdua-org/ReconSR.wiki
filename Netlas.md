@@ -2,6 +2,9 @@
 
 The Netlas module is an API-backed intelligence engine for domains and IPv4 targets using the [Netlas.io](https://netlas.io) Host and Download APIs.
 
+> [!IMPORTANT]
+> **Data Attribution**: All host information, anonymity labels, vulnerabilities, threat intelligence data, and associated network context, etc., extracted by this module are exclusively provided by **[Netlas.io](https://netlas.io)**.
+
 To maximize flexibility, this module provides explicit demo mode support and exposes different entities depending on your API subscription plan.
 
 See [API Credentials](API-Keys) for configuration details.

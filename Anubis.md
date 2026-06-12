@@ -1,11 +1,14 @@
 # Anubis DB
 
+The Anubis module performs passive subdomain discovery by querying the Anubis DB API. It is a fast and lightweight module designed to expand the attack surface of a target domain without requiring direct interaction.
+
+> [!IMPORTANT]
+> **Data Attribution**: All passive DNS records and associated subdomain intelligence, etc., extracted by this module are exclusively provided by **[Anubis DB](https://anubisdb.com)**.
+
 > [!NOTE]
 > This module does **not** require any API keys or credentials. However, its behavior is governed by the global network and resolver settings. For comprehensive instructions on adjusting network-level settings, refer to the [Network Configuration](Network-Configuration) page.
 
 **Official Website**: [https://anubisdb.com/](https://anubisdb.com/)
-
-The Anubis module performs passive subdomain discovery by querying the Anubis DB API. It is a fast and lightweight module designed to expand the attack surface of a target domain without requiring direct interaction.
 
 ## Capabilities
 

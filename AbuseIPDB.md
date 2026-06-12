@@ -1,11 +1,14 @@
 # AbuseIPDB
 
+The AbuseIPDB module performs IP reputation checks against the AbuseIPDB service. It is designed to identify and analyze malicious IP addresses associated with spam, DDoS attacks, hacking attempts, and other abusive network behaviors.
+
+> [!IMPORTANT]
+> **Data Attribution**: All abuse reports, confidence scores, threat categories, and related IP intelligence, etc., extracted by this module are exclusively provided by **[AbuseIPDB](https://www.abuseipdb.com)**.
+
 > [!WARNING]
 > This module requires an active API key. If the **`AbuseIPDB`** configuration value is empty, the module will not be registered by the dispatcher and will not execute. For comprehensive instructions on managing keys, refer to the [API Credentials](API-Keys) page.
 
 **Official Website**: [https://www.abuseipdb.com/](https://www.abuseipdb.com/)
-
-The AbuseIPDB module performs IP reputation checks against the AbuseIPDB service. It is designed to identify and analyze malicious IP addresses associated with spam, DDoS attacks, hacking attempts, and other abusive network behaviors.
 
 ## Capabilities
 

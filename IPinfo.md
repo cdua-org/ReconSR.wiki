@@ -3,6 +3,9 @@
 The IPinfo module interfaces with the [IPinfo](https://ipinfo.io) API to provide comprehensive intelligence and context enrichment for IP addresses.
 
 > [!IMPORTANT]
+> **Data Attribution**: All geographic data, AS metadata, privacy detection, and associated IP context, etc., extracted by this module are exclusively provided by **[IPinfo](https://ipinfo.io)**.
+
+> [!IMPORTANT]
 > **API Key Required**: This module relies entirely on the IPinfo API. If no API key is configured (see [API Credentials](API-Keys) for instructions), the module will expose zero capabilities and will not execute, adhering to our [Global Settings](Global-Configuration) logic.
 
 ## Configuration & Limits

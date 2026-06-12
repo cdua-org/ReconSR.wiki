@@ -1,12 +1,15 @@
 # IP Metadata
 
+The IP Metadata module provides comprehensive intelligence gathering for IPv4 and IPv6 addresses. It aggregates data from multiple sources to extract routing information, reverse DNS records, network descriptions, abuse contacts, and threat intelligence tags.
+
+> [!IMPORTANT]
+> **Data Attribution**: All reverse DNS records, network descriptions, abuse contacts, and threat intelligence tags, etc., extracted by this module are provided by the global DNS infrastructure, **[Team Cymru](https://team-cymru.com/)**, the **[RIPEstat](https://stat.ripe.net)** API, the **[Tor Project](https://metrics.torproject.org/)**, **[DAN.me.uk](https://www.dan.me.uk/)**, **[Spamhaus](https://www.spamhaus.org/)**, **[Barracuda Central](https://www.barracudacentral.org/)**, and **[SpamCop](https://www.spamcop.net/)**.
+
 > [!NOTE]
 > This module utilizes global DNS resolvers (for PTR, DNSBL, and Team Cymru queries) and the RIPEstat API (for WHOIS and abuse contacts). It does **not** require any API credentials. Its behavior, including retry logic and timeout boundaries for both DNS and API requests, is governed by the global network and resolver settings. For comprehensive instructions on adjusting network-level settings, refer to the [Network Configuration](Network-Configuration) page.
 
 > [!WARNING]
 > Because this module relies on unauthenticated queries to external third-party services, processing a massive volume of IP addresses—or scanning from a poor-reputation IP—may result in your scanner's IP address being rate-limited or permanently blocked by the providers. You may encounter intermittent network or connection errors as a result. To mitigate access restrictions, it is highly recommended to use IP rotation (e.g., VPNs or proxies) and carefully tune the retry delays outlined in the [Network Configuration](Network-Configuration) page.
-
-The IP Metadata module provides comprehensive intelligence gathering for IPv4 and IPv6 addresses. It aggregates data from multiple sources to extract routing information, reverse DNS records, network descriptions, abuse contacts, and threat intelligence tags.
 
 ## Capabilities
 

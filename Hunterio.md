@@ -1,9 +1,12 @@
 # Hunter.io
 
+The Hunter.io module leverages the commercial Hunter.io API to perform extensive open-source intelligence (OSINT) gathering on corporate domains. It discovers employee email addresses, validates their deliverability, extracts associated professional profiles, and meticulously links the original source URLs where the data was scraped.
+
+> [!IMPORTANT]
+> **Data Attribution**: All corporate details, email addresses, deliverability status, professional profiles, and social links, etc., extracted by this module are exclusively provided by **[Hunter.io](https://hunter.io)**.
+
 > [!WARNING]
 > **API Key Required**: This module strictly requires an active API key to function. If the `Hunterio` key is missing from your configuration, the module simply will not return its functions for selection. For more details on how modules handle missing keys, refer to [Global Settings](Global-Configuration) and [API Credentials](API-Keys).
-
-The Hunter.io module leverages the commercial Hunter.io API to perform extensive open-source intelligence (OSINT) gathering on corporate domains. It discovers employee email addresses, validates their deliverability, extracts associated professional profiles, and meticulously links the original source URLs where the data was scraped.
 
 **Data Source**: [Hunter.io](https://hunter.io/)
 

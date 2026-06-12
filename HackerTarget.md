@@ -1,9 +1,12 @@
 # HackerTarget
 
+The HackerTarget module provides passive DNS (pDNS) enumeration capabilities. It queries HackerTarget's extensive historical and active DNS databases to discover subdomains and their associated IP addresses, helping map out the target's external infrastructure footprint without directly interacting with the target's servers.
+
+> [!IMPORTANT]
+> **Data Attribution**: All passive DNS records, discovered subdomains, and associated IP address mappings, extracted by this module are exclusively provided by **[HackerTarget](https://hackertarget.com)**.
+
 > [!NOTE]
 > This module queries external third-party APIs and is subject to rate limiting and connectivity rules. To configure connection timeouts, retry delays, and maximum attempt logic, refer to the [Network Configuration](Network-Configuration) page. To configure authentication, refer to the [API Credentials](API-Keys) page.
-
-The HackerTarget module provides passive DNS (pDNS) enumeration capabilities. It queries HackerTarget's extensive historical and active DNS databases to discover subdomains and their associated IP addresses, helping map out the target's external infrastructure footprint without directly interacting with the target's servers.
 
 **Data Source**: [HackerTarget](https://hackertarget.com/)
 

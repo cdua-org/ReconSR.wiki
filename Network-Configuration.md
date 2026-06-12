@@ -430,7 +430,7 @@ AbuseIPDBmaxAgeInDays=30
 
 ## CIRCL Options
 
-CIRCL settings control vulnerability enrichment depth, optional linked data, retry behavior, and retry delay.
+CIRCL settings control vulnerability enrichment depth, CPE search parameters, optional linked data, and retry behavior.
 
 | Option | Default | Description |
 | --- | ---: | --- |
@@ -439,6 +439,11 @@ CIRCL settings control vulnerability enrichment depth, optional linked data, ret
 | **`CirclWithComments`** | `false` | Includes comments. |
 | **`CirclWithBundles`** | `false` | Includes bundles. |
 | **`CirclWithSightings`** | `false` | Includes sightings. |
+| **`CirclCPESortOrder`** | `desc` | Sort order for CPE search results: `asc` or `desc`. |
+| **`CirclCPEDateSort`** | `updated` | Date sort field for CPE search: ``, `published`, `updated`, or `reserved`. |
+| **`CirclCPEPerPage`** | `100` | Maximum number of results per page for CPE search (max 100). |
+| **`CirclCPESource`** | `cvelistv5` | Data source for CPE search: `cvelistv5` (native CIRCL/CNA) or `nvd` (NVD/NIST). |
+| **`CirclCPEMaxPages`** | `1` | Maximum number of pages to fetch for CPE search. |
 | **`MaxRetriesCircl`** | `3` | Maximum retry attempts for CIRCL API requests. |
 | **`CirclRetryBaseDelay`** | `5` | Base pause, in seconds, for exponential backoff between CIRCL API retry attempts. |
 

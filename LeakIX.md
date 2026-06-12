@@ -1,11 +1,14 @@
 # LeakIX
 
+The LeakIX module interfaces with the LeakIX API to discover exposed services, data leaks, leaked credentials, and passive subdomain intelligence for domains and IP addresses. LeakIX aggregates Internet-wide scan data to identify misconfigured, compromised, or inadvertently exposed assets.
+
+> [!IMPORTANT]
+> **Data Attribution**: All exposed services, data leaks, leaked credentials, and passive subdomain intelligence, etc., extracted by this module are exclusively provided by **[LeakIX](https://leakix.net)**.
+
 > [!WARNING]
 > This module requires an active API key. If the **`LeakIX`** configuration value is empty, the module will not be registered by the dispatcher and will not execute. For comprehensive instructions on managing keys, refer to the [API Credentials](API-Keys) page.
 
 **Official Website**: [https://leakix.net/](https://leakix.net/)
-
-The LeakIX module interfaces with the LeakIX API to discover exposed services, data leaks, leaked credentials, and passive subdomain intelligence for domains and IP addresses. LeakIX aggregates Internet-wide scan data to identify misconfigured, compromised, or inadvertently exposed assets.
 
 ## Configuration & Limits
 

@@ -2,6 +2,9 @@
 
 The Shodan module is one of the most powerful reconnaissance engines in the framework. It interfaces with the Shodan search engine to extract profound intelligence on IP addresses, subdomains, open ports, banners, and vulnerabilities.
 
+> [!IMPORTANT]
+> **Data Attribution**: All hostnames, open ports, vulnerabilities, software tags, and related infrastructure intelligence, etc., extracted by this module are exclusively provided by **[Shodan](https://www.shodan.io)**.
+
 To maximize flexibility, this module provides two entirely separate paths depending on your configuration in [API Credentials](API-Keys).
 
 ## 1. Free InternetDB Intelligence
