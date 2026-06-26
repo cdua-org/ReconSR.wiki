@@ -23,6 +23,7 @@ The module accepts **IPv4** and **IPv6** nodes, querying the IP address endpoint
 * **Location & Identity**: Extracts `Geo` coordinates (Country and Continent) and the `JARM` TLS fingerprint.
 * **Threat Scoring**: Extracts malicious and suspicious conviction scores if the IP is flagged by security vendors.
 * **Tags**: Extracts VirusTotal behavioral tags.
+* **Communicating Files**: Queries the API for files that communicate with the target IP address. Extracts comprehensive file metadata including file hashes (SHA256), PE metadata, file names, magic bytes, dates, threat scores, classifications, categories, YARA/Sigma rules, IDS alerts, malware configurations, behavioral tags, sandbox verdicts, reputation, certificates, DEB/RPM info, etc.
 
 ---
 
@@ -39,3 +40,4 @@ The module accepts **Domain** nodes (and optionally **Subdomain** nodes if enabl
 * **SSL Certificates**: Deeply parses the last HTTPS certificate to extract domains from the Subject Alternative Name (SAN) field (tagged `San`, and `Wildcard` if applicable), as well as the `Cert Issuer`, `Cert Expiration`, and `Cert Fingerprint`.
 * **Metadata & Reputation**: Extracts community `Reputation` scores, `Popularity Rank`, `Categories` (by various providers), and `Crowdsourced Context`.
 * **Threat Scoring**: Extracts malicious and suspicious conviction scores along with the names of the flagging engines.
+* **Communicating Files**: Queries the API for files that communicate with the target domain. Extracts the same comprehensive file metadata as the IP endpoint.

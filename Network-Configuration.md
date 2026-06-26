@@ -78,6 +78,8 @@ DNS settings control how ReconSR resolves records and performs DNS-heavy discove
 | **`DNSBruteTimeout`** | `40` | Timeout, in seconds, for concurrent brute-force DNS operations such as `DKIM`, `SRV`, and `TLSA`. |
 | **`DNSConcurrency`** | `10` | Maximum number of parallel goroutines used by brute-force DNS handlers. |
 | **`MaxRetriesDNS`** | `3` | Maximum retry attempts for DNS resolution. |
+| **`MaxRetriesPreflight`** | `5` | Maximum DNS server rotation attempts during preflight zone health checks. |
+| **`PreflightTimeout`** | `7` | Timeout, in seconds, for each individual DNS attempt during preflight checks. |
 
 Example:
 
@@ -88,6 +90,8 @@ DNSFallbackTimeout=15
 DNSBruteTimeout=40
 DNSConcurrency=10
 MaxRetriesDNS=3
+MaxRetriesPreflight=5
+PreflightTimeout=7
 ```
 
 ## DNS Resolver Lists
@@ -309,13 +313,15 @@ Anubis settings control how many historical subdomain records ReconSR processes 
 
 | Option | Default | Description |
 | --- | ---: | --- |
-| **`AnubisLimit`** | `1000` | Maximum number of subdomains to process from Anubis. The service can support values up to `10000`. |
+| **`MaxRetriesAnubis`** | `3` | Maximum retry attempts for Anubis API requests. |
+| **`AnubisLimit`** | `10000` | Maximum number of subdomains to process from anubisdb.com. |
 
 Example:
 
 ```ini
 [Options]
-AnubisLimit=1000
+MaxRetriesAnubis=3
+AnubisLimit=10000
 ```
 
 ## VirusTotal Options
@@ -446,6 +452,7 @@ CIRCL settings control vulnerability enrichment depth, CPE search parameters, op
 | **`CirclCPEMaxPages`** | `1` | Maximum number of pages to fetch for CPE search. |
 | **`MaxRetriesCircl`** | `3` | Maximum retry attempts for CIRCL API requests. |
 | **`CirclRetryBaseDelay`** | `5` | Base pause, in seconds, for exponential backoff between CIRCL API retry attempts. |
+| **`CirclMutexDelayMs`** | `3000` | Base pause, in milliseconds, between consecutive CIRCL API requests. |
 
 Example:
 
@@ -458,6 +465,12 @@ CirclWithBundles=false
 CirclWithSightings=false
 MaxRetriesCircl=3
 CirclRetryBaseDelay=5
+CirclCPESortOrder=desc
+CirclCPEDateSort=updated
+CirclCPEPerPage=100
+CirclCPESource=cvelistv5
+CirclCPEMaxPages=1
+CirclMutexDelayMs=3000
 ```
 
 ## LeakIX Options
@@ -616,6 +629,8 @@ DNSFallbackTimeout=15
 DNSBruteTimeout=40
 DNSConcurrency=10
 MaxRetriesDNS=3
+MaxRetriesPreflight=5
+PreflightTimeout=7
 
 ### HTTP & General Network Request Options ###
 HTTPTimeout=30
@@ -644,7 +659,8 @@ MaxRetriesIPMeta=3
 DisableMailcryptoBruteForce=true
 
 ### Anubis Options ###
-AnubisLimit=1000
+MaxRetriesAnubis=3
+AnubisLimit=10000
 
 ### VirusTotal Options ###
 VirustotalDelayMs=15000
@@ -671,6 +687,12 @@ CirclWithBundles=false
 CirclWithSightings=false
 MaxRetriesCircl=3
 CirclRetryBaseDelay=5
+CirclCPESortOrder=desc
+CirclCPEDateSort=updated
+CirclCPEPerPage=100
+CirclCPESource=cvelistv5
+CirclCPEMaxPages=1
+CirclMutexDelayMs=3000
 
 ### Hunter.io Options ###
 HunterioLimit=10
